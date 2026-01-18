@@ -1,0 +1,66 @@
+{
+    "PadelAgent": {
+        "checkpoints": [
+            {
+                "steps": 8499971,
+                "file_path": "results\\EventBased_v1\\PadelAgent\\PadelAgent-8499971.onnx",
+                "reward": 0.18681318681318682,
+                "creation_time": 1767536462.946006,
+                "auxillary_file_paths": [
+                    "results\\EventBased_v1\\PadelAgent\\PadelAgent-8499971.pt"
+                ]
+            },
+            {
+                "steps": 8999994,
+                "file_path": "results\\EventBased_v1\\PadelAgent\\PadelAgent-8999994.onnx",
+                "reward": 0.014925373134328358,
+                "creation_time": 1767545942.802937,
+                "auxillary_file_paths": [
+                    "results\\EventBased_v1\\PadelAgent\\PadelAgent-8999994.pt"
+                ]
+            },
+            {
+                "steps": 9499997,
+                "file_path": "results\\EventBased_v1\\PadelAgent\\PadelAgent-9499997.onnx",
+                "reward": 0.1076923076923077,
+                "creation_time": 1767555837.7043204,
+                "auxillary_file_paths": [
+                    "results\\EventBased_v1\\PadelAgent\\PadelAgent-9499997.pt"
+                ]
+            },
+            {
+                "steps": 9999991,
+                "file_path": "results\\EventBased_v1\\PadelAgent\\PadelAgent-9999991.onnx",
+                "reward": 0.26373626373626374,
+                "creation_time": 1767564586.2501478,
+                "auxillary_file_paths": [
+                    "results\\EventBased_v1\\PadelAgent\\PadelAgent-9999991.pt"
+                ]
+            },
+            {
+                "steps": 10000025,
+                "file_path": "results\\EventBased_v1\\PadelAgent\\PadelAgent-10000025.onnx",
+                "reward": 0.2568306010928962,
+                "creation_time": 1767564586.4111192,
+                "auxillary_file_paths": [
+                    "results\\EventBased_v1\\PadelAgent\\PadelAgent-10000025.pt"
+                ]
+            }
+        ],
+        "elo": 3066.920722254374,
+        "final_checkpoint": {
+            "steps": 10000025,
+            "file_path": "results\\EventBased_v1\\PadelAgent.onnx",
+            "reward": 0.2568306010928962,
+            "creation_time": 1767564586.4111192,
+            "auxillary_file_paths": [
+                "results\\EventBased_v1\\PadelAgent\\PadelAgent-10000025.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.5.1+cu121"
+    }
+}

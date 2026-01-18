@@ -1,0 +1,66 @@
+{
+    "PadelAgent": {
+        "checkpoints": [
+            {
+                "steps": 8499995,
+                "file_path": "results\\LogMejorado3\\PadelAgent\\PadelAgent-8499995.onnx",
+                "reward": -0.04983388704318937,
+                "creation_time": 1766614320.8791625,
+                "auxillary_file_paths": [
+                    "results\\LogMejorado3\\PadelAgent\\PadelAgent-8499995.pt"
+                ]
+            },
+            {
+                "steps": 8999984,
+                "file_path": "results\\LogMejorado3\\PadelAgent\\PadelAgent-8999984.onnx",
+                "reward": 0.04,
+                "creation_time": 1766620459.2895262,
+                "auxillary_file_paths": [
+                    "results\\LogMejorado3\\PadelAgent\\PadelAgent-8999984.pt"
+                ]
+            },
+            {
+                "steps": 9499956,
+                "file_path": "results\\LogMejorado3\\PadelAgent\\PadelAgent-9499956.onnx",
+                "reward": -0.15789473684210525,
+                "creation_time": 1766626746.2356668,
+                "auxillary_file_paths": [
+                    "results\\LogMejorado3\\PadelAgent\\PadelAgent-9499956.pt"
+                ]
+            },
+            {
+                "steps": 9999968,
+                "file_path": "results\\LogMejorado3\\PadelAgent\\PadelAgent-9999968.onnx",
+                "reward": 1.0,
+                "creation_time": 1766633419.6167078,
+                "auxillary_file_paths": [
+                    "results\\LogMejorado3\\PadelAgent\\PadelAgent-9999968.pt"
+                ]
+            },
+            {
+                "steps": 10000096,
+                "file_path": "results\\LogMejorado3\\PadelAgent\\PadelAgent-10000096.onnx",
+                "reward": 1.0,
+                "creation_time": 1766633419.8262544,
+                "auxillary_file_paths": [
+                    "results\\LogMejorado3\\PadelAgent\\PadelAgent-10000096.pt"
+                ]
+            }
+        ],
+        "elo": 2708.975088671187,
+        "final_checkpoint": {
+            "steps": 10000096,
+            "file_path": "results\\LogMejorado3\\PadelAgent.onnx",
+            "reward": 1.0,
+            "creation_time": 1766633419.8262544,
+            "auxillary_file_paths": [
+                "results\\LogMejorado3\\PadelAgent\\PadelAgent-10000096.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.5.1+cu121"
+    }
+}

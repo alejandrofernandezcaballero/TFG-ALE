@@ -1,0 +1,38 @@
+======================================================================
+INFORME DE ANÁLISIS DEL ENTRENAMIENTO (v1)
+Generado: 2026-01-14 03:30:30
+======================================================================
+
+📊 DATOS CARGADOS:
+   Episodios: 81,714
+   Eventos: 775,426
+   Rango episodios: 0 - 81713
+
+⏱️ DURACIÓN DE PUNTOS:
+   Media: 1.508s
+   Mediana: 1.211s
+   P25–P75: 0.762s – 1.836s
+   Max: 278.320s
+
+🎾 GOLPES POR PUNTO:
+   Media: 5.192
+   Mediana: 4.000
+   P25–P75: 3.000 – 6.000
+   Max: 65.000
+
+🏆 VICTORIAS:
+   T1: 40,563 (49.64%)
+   T2: 41,151 (50.36%)
+
+❌ CAUSAS DE FIN DE PUNTO (top 10):
+   FirstBounceOwnSide: 37,052 (45.34%)
+   DoubleBounce: 35,437 (43.37%)
+   NetDirect: 5,348 (6.54%)
+   PlayerDoubleTouch: 1,936 (2.37%)
+   PlayerTouchOpponent: 895 (1.10%)
+   Out: 492 (0.60%)
+   WallBeforeFloor: 466 (0.57%)
+   ServeFaultNoBounce: 81 (0.10%)
+   ServeMeshFault: 7 (0.01%)
+
+======================================================================
